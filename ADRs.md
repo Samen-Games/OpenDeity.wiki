@@ -18,3 +18,7 @@ Alternatively, to see all ADRs and their corresponding discussions. See the disc
 ## [ADR 001: Use Nygard-Style ADRs](https://github.com/Samen-Games/OpenDeity/discussions/1)
 
 `✅ accepted`
+
+## [ADR 002: Game Engine](https://github.com/Samen-Games/OpenDeity/discussions/2)
+
+`✅ accepted`
