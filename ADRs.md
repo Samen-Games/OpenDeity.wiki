@@ -9,6 +9,12 @@ This page contains all ADRs so far. If you want to open a new ADR, create a new 
 `🆕 superseded` - [ADR <NUMBER>: <TITLE>](<SECTION LINK TO SUPERSEDING ADR>)
 ```
 
+Alternatively, to see all ADRs and their corresponding discussions. See the discussions page with the filters to show all ADR tagged discussions: https://github.com/Samen-Games/OpenDeity/discussions/categories/general?discussions_q=category%3AGeneral+label%3AADR
+
+
+***
+
+
 ## [ADR 001: Use Nygard-Style ADRs](https://github.com/Samen-Games/OpenDeity/discussions/1)
 
 `✅ accepted`
