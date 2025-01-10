@@ -27,6 +27,12 @@ Villagers, or followers more accurately, are the cornerstone of the game. Withou
 
 Where's the fun in being a god when you don't have access to magic? Fireballs, miraculous food creation, unleashing plagues, you name it. As an all powerful being, it is your choice how you manipulate the world. Clever, well-placed changes with minimal effort can lead to fantastic outcomes and preserves the player's magic source. Think of changing the flow of a river to run right past the village, supplying fresh water and irrigation. If the player decides to be less subtle, forgo all farming and directly supply magical food. Those farmers can now pray some more, and maybe slaughter a goat in your name.
 
+## Working on an open-source project
+
+Working together on an open-source project like OpenDeity is a collaborative and rewarding experience. Communication is key to ensuring that everyone is on the same page and that contributions are effectively integrated. Since open-source projects often involve contributors from different time zones and backgrounds, asynchronous communication becomes essential. This means that writing clear and comprehensive documentation is crucial. Without the right context, even the most splendid contributions can be misunderstood or overlooked.
+
+The OpenDeity project uses the wiki and Architecture Decision Records (ADRs) to facilitate this communication. ADRs are invaluable for onboarding new contributors and guiding all contributors through the project's decision-making processes. They provide a structured way to document the reasoning behind technical choices, ensuring that everyone understands the project's direction. We encourage all contributors to create ADRs to share their insights and decisions, fostering a transparent and collaborative environment. By doing so, we can build a stronger, more cohesive community and create an even better game together.
+
 ## Disclaimers
 
 ### All features are subject to change
