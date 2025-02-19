@@ -1,4 +1,4 @@
-### Deity
+#### Deity
 
 A human or computer controlled entity with magic and world altering powers. Deities form what is known as the PC (playable character). In a typical setting, the PC is the protagonist to the computer controlled antagonist.
 
